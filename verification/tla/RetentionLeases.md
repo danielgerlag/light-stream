@@ -64,17 +64,16 @@ There are no state constraints, symmetry reductions, or randomized simulation.
 
 ## Run with TLC
 
-Use Java 21 and the official TLA+ tools release
-[`v1.8.0`](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0).
+Use Java 21 and the [vendored official TLA+ tools build](tools/README.md)
+at revision `ee917f66ce5cd75fe18845f5fdd9aa0dbdf41e9c`.
 The `tla2tools.jar` SHA-256 is
 `28db9aefb82351b746c3d87cfab58a9c82ae704ebcc9ee7544b79e68462d6f1b`.
-Keep Java, the JAR, logs, and TLC state outside the checkout.
+Keep Java, logs, and TLC state outside the checkout.
 
 From the repository root in PowerShell, with Java on `PATH`:
 
 ```powershell
-$TlcJar = Join-Path $env:TEMP 'tla2tools-1.8.0.jar'
-Invoke-WebRequest 'https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar' -OutFile $TlcJar
+$TlcJar = (Resolve-Path .\verification\tla\tools\tla2tools-ee917f6.jar).Path
 if ((Get-FileHash $TlcJar -Algorithm SHA256).Hash -ne '28db9aefb82351b746c3d87cfab58a9c82ae704ebcc9ee7544b79e68462d6f1b') {
     throw 'TLC checksum mismatch'
 }

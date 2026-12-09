@@ -31,9 +31,11 @@ if ($LASTEXITCODE -ne 0) { throw 'Rust/model correspondence failed' }
 Remove-Item Env:LIGHT_STREAM_TLA_TRACES
 ```
 
-`--java` accepts an explicit Java executable path. The runner downloads only the
-official TLA+ `v1.8.0` JAR, verifies its pinned SHA-256 on every run (including
-cache hits), and rejects an existing evidence directory.
+`--java` accepts an explicit Java executable path. The runner copies the
+[vendored official TLA+ build](tools/README.md) to an external cache, verifies its
+pinned SHA-256 on every run (including cache hits), and rejects an existing
+evidence directory. Tool bootstrapping needs no network access and does not
+depend on upstream's replaceable `v1.8.0` rolling release.
 Use `--profile full` for the larger original retention model. The other models
 and all negative controls run in both profiles.
 

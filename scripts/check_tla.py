@@ -1,19 +1,19 @@
-"""Reproducible TLC gate. All downloaded tools and generated evidence stay outside source."""
+"""Reproducible TLC gate using vendored tools and external cache/evidence."""
 
 import argparse
 import hashlib
 import json
 import shutil
 import subprocess
-import urllib.request
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
 MODELS = ROOT / "verification" / "tla"
 TLC_VERSION = "1.8.0"
+TLC_REVISION = "ee917f66ce5cd75fe18845f5fdd9aa0dbdf41e9c"
 TLC_SHA256 = "28db9aefb82351b746c3d87cfab58a9c82ae704ebcc9ee7544b79e68462d6f1b"
-TLC_URL = f"https://github.com/tlaplus/tlaplus/releases/download/v{TLC_VERSION}/tla2tools.jar"
+TLC_SOURCE = MODELS / "tools" / "tla2tools-ee917f6.jar"
 
 
 def verified_jar(cache):
@@ -22,7 +22,7 @@ def verified_jar(cache):
     if not jar.exists():
         temporary = jar.with_suffix(".download")
         try:
-            urllib.request.urlretrieve(TLC_URL, temporary)
+            shutil.copyfile(TLC_SOURCE, temporary)
             verify_digest(temporary)
             temporary.replace(jar)
         finally:
@@ -90,7 +90,9 @@ def main():
     artifacts.mkdir(parents=True, exist_ok=False)
     jar = verified_jar(args.cache.resolve())
     (artifacts / "tools.json").write_text(json.dumps({
-        "tlc_version": TLC_VERSION, "tlc_sha256": TLC_SHA256, "tlc_url": TLC_URL,
+        "tlc_version": TLC_VERSION, "tlc_sha256": TLC_SHA256,
+        "tlc_source": str(TLC_SOURCE.relative_to(ROOT)),
+        "tlc_revision": TLC_REVISION,
     }, indent=2) + "\n", encoding="utf-8")
     with (artifacts / "java.log").open("w", encoding="utf-8") as log:
         subprocess.run([args.java, "-version"], stdout=log, stderr=subprocess.STDOUT, check=True)
