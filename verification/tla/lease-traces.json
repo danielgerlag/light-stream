@@ -1,7 +1,7 @@
 {
-  "config_sha256": "8589c878f6ffc4c0ca76e1e91c235bfe7a4be8b5e6e4116a2e0d197a8344f910",
+  "config_sha256": "c8282af3201cffa890d46683b7c6078003cd8ae43d591a240ab1920c5578c0bb",
   "format": 1,
-  "model_sha256": "5dfae543268d54ef0206496e8709d83d709f609c10b51de6f20a00565ce9e3aa",
+  "model_sha256": "ddbb6649a6e20135ca247dcd01cfa31267bc25759d343cfd2970522c8c11b4d7",
   "traces": [
     [
       {
