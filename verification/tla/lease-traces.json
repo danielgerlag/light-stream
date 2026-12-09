@@ -1,0 +1,6949 @@
+{
+  "config_sha256": "8589c878f6ffc4c0ca76e1e91c235bfe7a4be8b5e6e4116a2e0d197a8344f910",
+  "format": 1,
+  "model_sha256": "5dfae543268d54ef0206496e8709d83d709f609c10b51de6f20a00565ce9e3aa",
+  "traces": [
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 1,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 1,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 2,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 2,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [],
+            "upper": 0
+          },
+          "result": "stale"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 1,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "limit"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "inactive"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 1,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "limit"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 1,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "limit"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 1,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "limit"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 1,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "conflict"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 3,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "renew",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "inactive"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 2,
+          "id": 4,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "inactive"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 2,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "stale"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 2,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 2,
+            "retained": [],
+            "upper": 2
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 1,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 2,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 1,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 2,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "stale"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "fence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "fence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 0,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 0,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "unfence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0
+            ],
+            "upper": 1
+          },
+          "result": "unfence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "fence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "fence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 3,
+          "last": 1,
+          "lease": 2,
+          "lo": 3,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 0,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "expired_cursor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 0,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "unfence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0
+            ],
+            "upper": 0
+          },
+          "result": "unfence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 1000000,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "renew",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "range"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 1,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "renew",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "range"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 4,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "stale"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "restart"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 3,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "renew",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "clock"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 60001,
+          "expected": 0,
+          "first": 1,
+          "hi": 2,
+          "id": 4,
+          "last": 2,
+          "lease": 2,
+          "lo": 2,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "limit"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 2,
+          "id": 5,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 1,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 1,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 2,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 2
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 5,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 5,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 3,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 5,
+            "retained": [
+              1
+            ],
+            "upper": 5
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 5,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 5,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 1,
+                "expires": 4,
+                "first": 0,
+                "generation": 3,
+                "hard": 900000,
+                "last": 1,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 5,
+            "retained": [],
+            "upper": 5
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "fence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "fence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 0,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": true,
+            "floor": 2,
+            "hint": 0,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "unfence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "unfence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 2,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 1
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "conflict"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [
+              1
+            ],
+            "upper": 3
+          },
+          "result": "stale"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "expired"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 3,
+            "retained": [],
+            "upper": 3
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 1,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "conflict"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 3,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "renew",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 2,
+          "id": 4,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 3,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 2,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 2
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 2,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 3,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 2,
+            "retained": [
+              1
+            ],
+            "upper": 2
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 2,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 2,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 4,
+                "first": 0,
+                "generation": 3,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 2,
+            "retained": [],
+            "upper": 2
+          },
+          "result": "maintained"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 3,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 1,
+          "hi": 0,
+          "id": 2,
+          "last": 2,
+          "lease": 2,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 5,
+            "count": 2,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 5,
+            "count": 2,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 5,
+            "count": 2,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 4,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "stale"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "stale"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 3,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 3,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 3,
+                "expires": 2,
+                "first": 0,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "stale"
+        }
+      }
+    ],
+    [
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 3,
+          "duration": 2,
+          "expected": 0,
+          "first": 1,
+          "hi": 0,
+          "id": 1,
+          "last": 2,
+          "lease": 1,
+          "lo": 0,
+          "op": "admit",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 0,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 2,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "floor",
+          "records": 1,
+          "target": 2
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 0,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              0,
+              1
+            ],
+            "upper": 0
+          },
+          "result": "floor"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "maintained"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "fence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 2,
+            "count": 1,
+            "cursor": 1,
+            "fenced": true,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 1,
+                "hard": 900000,
+                "last": 2,
+                "status": "active"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 0,
+            "retained": [
+              1
+            ],
+            "upper": 0
+          },
+          "result": "fence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 3,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "release",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": true,
+            "floor": 2,
+            "hint": 1,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "lease"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "restart",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": true,
+            "floor": 2,
+            "hint": 1,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "restart"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 0,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 0,
+          "op": "unfence",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "unfence"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 0,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 1,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [
+              1
+            ],
+            "upper": 1
+          },
+          "result": "stale"
+        }
+      },
+      {
+        "command": {
+          "byteLimit": 3,
+          "cap": 0,
+          "duration": 0,
+          "expected": 1,
+          "first": 0,
+          "hi": 1,
+          "id": 1,
+          "last": 0,
+          "lease": 1,
+          "lo": 1,
+          "op": "maintain",
+          "records": 1,
+          "target": 0
+        },
+        "expected": {
+          "new": {
+            "budget": 0,
+            "count": 0,
+            "cursor": 2,
+            "fenced": false,
+            "floor": 2,
+            "hint": 2,
+            "leases": [
+              {
+                "bytes": 2,
+                "expires": 2,
+                "first": 1,
+                "generation": 2,
+                "hard": 900000,
+                "last": 2,
+                "status": "released"
+              },
+              {
+                "bytes": 0,
+                "expires": 0,
+                "first": 0,
+                "generation": 0,
+                "hard": 0,
+                "last": 0,
+                "status": "unused"
+              }
+            ],
+            "lower": 1,
+            "retained": [],
+            "upper": 1
+          },
+          "result": "maintained"
+        }
+      }
+    ]
+  ]
+}
