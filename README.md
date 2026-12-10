@@ -9,6 +9,7 @@ The [POC guide](poc/README.md) contains the full experiment commands and limitat
 The [coding-agent implementation plan](docs/implementation/README.md) defines the production work, mandatory end-to-end gates, and optional security review.
 The [production module map](docs/api/module-map.md) explains the crate boundaries.
 The [CLI reference](docs/api/cli.md) defines the JSON and exit-code contract.
+The [formal verification suite](verification/tla/README.md) checks retention, snapshot ownership, and voter replacement with TLA+, and replays model-generated lease histories against Rust storage.
 
 ## Build
 

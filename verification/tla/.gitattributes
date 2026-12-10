@@ -1,0 +1,4 @@
+*.tla text eol=lf
+*.cfg text eol=lf
+*.json text eol=lf
+tools/*.jar binary

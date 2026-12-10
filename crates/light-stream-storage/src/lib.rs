@@ -7311,6 +7311,8 @@ mod tests {
 
     static TEST_ID: AtomicU64 = AtomicU64::new(1);
 
+    mod model_trace_tests;
+
     #[test]
     fn decode_rejects_unsupported_stored_value_version() {
         let bytes = serde_json::to_vec(&StoredValue {
